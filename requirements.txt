@@ -1,0 +1,5 @@
+numpy
+matplotlib
+scikit-learn
+tensorflow   # only used to download the MNIST images (no neural network is built)
+jupyter
